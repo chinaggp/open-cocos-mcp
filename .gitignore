@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+Thumbs.db
+.worktrees/
+worktrees/
+
+.agent/plans/2026-04-01-cocos-creator-mcp-implementation-plan.md

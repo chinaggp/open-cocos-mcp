@@ -1,0 +1,20 @@
+{
+  "name": "open-cocos-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/shared-protocol",
+    "packages/mcp-server",
+    "packages/creator-extension"
+  ],
+  "scripts": {
+    "build": "npm.cmd run build -w @open-cocos-mcp/shared-protocol && npm.cmd run build -w @open-cocos-mcp/mcp-server && npm.cmd run build -w open-cocos-mcp-extension",
+    "test": "npm.cmd run build -w @open-cocos-mcp/shared-protocol && npm.cmd run build -w @open-cocos-mcp/mcp-server && node --test packages/*/tests/**/*.spec.mjs",
+    "test:watch": "npm.cmd run build -w @open-cocos-mcp/shared-protocol && npm.cmd run build -w @open-cocos-mcp/mcp-server && node --test --watch packages/*/tests/**/*.spec.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2"
+  }
+}

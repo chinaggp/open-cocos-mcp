@@ -1,0 +1,11 @@
+{
+  "name": "open-cocos-mcp-extension",
+  "version": "0.1.0",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@open-cocos-mcp/shared-protocol": "0.1.0"
+  }
+}
